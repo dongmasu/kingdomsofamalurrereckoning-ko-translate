@@ -130,13 +130,21 @@ Use `운명` for the gameplay concept `Fate`, but do not force it onto every
 ordinary English use of `fate`: translate by sense, such as `운세` for
 `fate-reading` or `행방` for learning what happened to someone. Keep
 established compounds distinct rather than normalizing them to `숙명`:
-`Fateweaver` is `페이트위버`, `Fateless One` is `운명 없는 자`, and the
-named practice `Fateweaving` is `운명 점술(Fateweaving)`. Other established
-names such as `Twists of Fate`, `Essence of Fate`, and `Tapestry of Fate`
-retain their own glossary forms. This decision supersedes only the Korean
-terminology in D-21512 (`Codex of Destiny`) and D-21736 (`Destiny Stone`);
-their historical records remain unchanged. The scoped cross-resource
-application and mixed-source exceptions are documented in the
+`Fateless One` is `운명 없는 자`. For the related `Fateweave` family, use
+`운명의 실을 엮다(Fateweave)`, `운명의 실 엮기(Fateweaving)`, and
+`운명의 실을 엮는 자(Fateweaver)`, respectively. Include the corresponding
+English source term in parentheses at every occurrence, even when it repeats
+in the same row; do not use a first-occurrence-only rule. Preserve source
+form exactly (including singular or plural, such as `Fateweavers`) and inflect
+the Korean naturally, placing particles after the closing parenthesis. Keep
+other established names such as `Twists of Fate`, `Essence of Fate`, and
+`Tapestry of Fate` in their own glossary forms. This Fateweave-family rule
+supersedes the prior `운명 점술(Fateweaving)` and `페이트위버(Fateweaver)`
+renderings; historical audit records remain unchanged. The Fate/Destiny
+terminology decision above supersedes only the Korean terminology in D-21512
+(`Codex of Destiny`) and D-21736 (`Destiny Stone`); their historical records
+remain unchanged. The scoped cross-resource application and mixed-source
+exceptions are documented in the
 [Fate/Destiny terminology review](../../audit/fate-destiny-terminology-review-20261116.md).
 
 ## Alfar Lineages
@@ -480,7 +488,7 @@ and [2026-10-26 bonus-fragment review](../../audit/translation-edit-addendum-202
 | `Health` / `vitality` | Render the numeric `Health` attribute as `체력`; lowercase `vitality` may mean general life/healthiness and is `활력`. `default:20690` uses `체력`, while `default:39166` was explicitly retained as `활력`; do not collapse the terms. | [Health terminology](../../audit/translation-edit-addendum-20261106.md#health-terminology-and-cora-banick-dialogue). |
 | `base:891:11` (`Lorestone`) | Use `로어스톤` for this generic collectible/category label, following D-133. D-21766's `not-an-issue` disposition covered entity registration and deferred lexical consistency; this entry does not register an entity or settle every `Lorestone` occurrence. | [Decision register](../../audit/decision-register-20261009.md); [D-21766 dispositions](../../audit/proper-name-short-label-dispositions-D21766.tsv); [application review](../../audit/lua-corpus-translation-application-20261115.md). |
 | Health/Mana absorption | Use `생명력 흡수 공격`, `마나 흡수 공격`, and flat `적중당 생명력/마나 흡수량 +N` for the reviewed effects. Do not add `%` based only on Japanese when English and Chinese give flat values. | [Effect terminology](../../audit/translation-edit-addendum-20261103.md#health-and-mana-absorption-effects). |
-| `Fateweaving` | Use `운명 점술(Fateweaving)` for the named practice/service, whose contexts describe reading fate and predicting outcomes. Retain a descriptive translation for `default:40909`, where fate threads literally weave around a target. Do not conflate it with the practitioner `Fateweaver`, the `Order of Fateweavers`, generic `운명의 속박`, or the reset action `Unbind Destiny` (`숙명 해방`). | [Clarity follow-up](../../audit/fateweaving-and-destiny-reset-clarity-20261127.md); [Occurrence review](../../audit/translation-edit-addendum-20261103.md#fateweaving-occurrence-review); [term distinctions](../../audit/fateweaver-fateweaving-binding-terms-20261110.md); [Fate/Destiny terminology review](../../audit/fate-destiny-terminology-review-20261116.md). |
+| `Fateweave` family | Use `운명의 실을 엮다(Fateweave)`, `운명의 실 엮기(Fateweaving)`, and `운명의 실을 엮는 자(Fateweaver)`. Pair every occurrence with its exact English source form, including repeats in one row and singular/plural forms; there is no first-occurrence-only exception. Inflect the Korean naturally and place particles after the parenthesis. This supersedes the prior `운명 점술(Fateweaving)` and `페이트위버(Fateweaver)` renderings. Keep `default:40909` as a descriptive sentence about fate threads, not an occurrence of these terms. Do not conflate the family with the `Order of Fateweavers`, generic `운명의 속박`, or `Unbind Destiny` (`숙명 해방`). | [Clarity follow-up](../../audit/fateweaving-and-destiny-reset-clarity-20261127.md); [Occurrence review](../../audit/translation-edit-addendum-20261103.md#fateweaving-occurrence-review); [term distinctions](../../audit/fateweaver-fateweaving-binding-terms-20261110.md); [Fate/Destiny terminology review](../../audit/fate-destiny-terminology-review-20261116.md). |
 | Named `Brother` / `Father` titles | The reviewed forms are `이름 수사(Brother Name)` and `이름 신부(Father Name)`. `default:16993` is the explicit exception `옥티엔 형제(Brother Octienne)`: he is a fellow Templar, not identified as a monk. Bare `Brother`, actual siblings, and unsupported fellowship uses are excluded. | [Title review](../../audit/translation-edit-addendum-20261103.md#brother-and-father-titles). |
 | `Developer Relations` at `default:10426` | Use the industry role label `DevRel`, not the literal `개발자 관계`. This exact-key decision supersedes the earlier unresolved “retain or translate” disposition; it does not establish a translation for other uses of `developer relations`. | [Lua-assisted localization review, November 15](../../audit/lua-script-extraction-and-reencoding-20261115.md#translation-evidence-and-scoped-updates); [Toss Tech usage](https://toss.im/career/article/53401). |
 | `Security Analyst` at `default:18413` | Use `보안 분석가`, following the English meaning and the Japanese row, which retains `Security Analyst`. The Chinese `证券分析师` means a securities analyst and is a conflicting supporting translation; do not generalize this key-specific discrepancy to other uses of `security`. | [Four-language credit-label revalidation, November 15](../../audit/lua-script-extraction-and-reencoding-20261115.md#four-language-revalidation-of-the-16-credit-labels). |
