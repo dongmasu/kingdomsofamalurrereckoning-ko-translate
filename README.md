@@ -3,7 +3,11 @@
 ## 한국어
 
 - Steam: [Kingdoms of Amalur: Re-Reckoning](https://store.steampowered.com/app/1041720/Kingdoms_of_Amalur_ReReckoning/)
-- 정식 한글 패치 ZIP: [다운로드](https://github.com/dongmasu/kingdomsofamalurrereckoning-ko-translate/releases/download/KingdomsOfAmalur_Korean_zh_cn_20261115225143/KingdomsOfAmalur_Korean_zh_cn_20261115225143.zip)
+- 정식 한글 패치 ZIP: [다운로드](https://github.com/dongmasu/kingdomsofamalurrereckoning-ko-translate/releases/download/KingdomsOfAmalur_Korean_zh_cn_20261201085950/KingdomsOfAmalur_Korean_zh_cn_20261201085950.zip)
+
+### 알려진 문제
+
+- 게임 내 책의 내용 일부가 보이지 않는 UI 문제가 있습니다. 게임에서 정식으로 지원하지 않는 폰트를 사용해서 발생한 것으로 추정하지만, 정확한 원인과 해결책은 아직 확인하지 못했습니다. 책을 다시 열거나 페이지를 넘겼다가 돌아오면 보이지 않는 부분이 달라질 수 있으므로, 여러 번 시도해 내용을 확인해 볼 수 있습니다. 또는 [한국어 번역 CSV](work/zh_cn/locatexts_zh_cn.koalocatext_default.csv)에서 보이는 문구를 검색해 전체 내용을 확인할 수 있습니다. 이 파일은 최신 작업본이므로 배포된 패치와 일부 다를 수 있습니다.
 
 ### 작업 배경과 감사
 
@@ -147,7 +151,11 @@ Nexus 원본 언패커는 UTF-8 디코딩 대신 각 입력 바이트에 `chr()`
 ## English
 
 - Steam: [Kingdoms of Amalur: Re-Reckoning](https://store.steampowered.com/app/1041720/Kingdoms_of_Amalur_ReReckoning/)
-- Official Korean patch ZIP: [Download](https://github.com/dongmasu/kingdomsofamalurrereckoning-ko-translate/releases/download/KingdomsOfAmalur_Korean_zh_cn_20261115225143/KingdomsOfAmalur_Korean_zh_cn_20261115225143.zip)
+- Official Korean patch ZIP: [Download](https://github.com/dongmasu/kingdomsofamalurrereckoning-ko-translate/releases/download/KingdomsOfAmalur_Korean_zh_cn_20261201085950/KingdomsOfAmalur_Korean_zh_cn_20261201085950.zip)
+
+### Known Issues
+
+- Some text in in-game books may not appear. The issue may be related to using a font not officially supported by the game, but the exact cause and a solution remain unknown. Reopening the book or changing pages and returning may hide different parts, so trying several times may help reveal the text. Alternatively, search for the visible text in the [Korean translation CSV](work/zh_cn/locatexts_zh_cn.koalocatext_default.csv) to read the full entry. This is the current working file and may differ from the released patch.
 
 ### Project Background and Acknowledgements
 

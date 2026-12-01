@@ -24,7 +24,28 @@ assets, and release notes.
   wording. Review every match and confirm the public note contains no
   unperformed-test disclaimer.
 
-## Latest Release: 2026-11-27
+## Latest Release: 2026-12-01
+
+- Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261201085950`.
+- GitHub Release title: `Korean Patch - 2026-12-01`.
+- ZIP: `dist/20261201085950/KingdomsOfAmalur_Korean_zh_cn_20261201085950.zip`.
+- ZIP size: 5,546,074 bytes.
+- ZIP SHA-256: `596fa1e37ab2f49e44e7f35350465ddda5e970018f09b594599c999bd9acc8cf`.
+- This package supersedes the 2026-11-27 release tagged
+  `KingdomsOfAmalur_Korean_zh_cn_20261127234257`. The ZIP is a GitHub
+  Release asset, not a Git-tracked file.
+- Selected dialogue register and phrasing, proper-name transliterations, and
+  Fateweave terminology were rechecked and updated where supported by source
+  context. The README now documents the known in-game book text display issue.
+- `bash tools/build.sh` passed 13 installer tests, structure and immutable
+  sidecar checks, binary round trips for `affix` (3,451 rows), `base` (4,844
+  rows), and `default` (65,135 rows), and ZIP integrity validation.
+- All 157 tool tests and 50 audit tests passed. All 65,135 dialogue-review
+  fingerprints validated; the dialogue catalogs and repeated-source index
+  passed reproducibility checks. The supported source-game baseline remains
+  `cs:15032`.
+
+## Previous Release: 2026-11-27
 
 - Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261127234257`.
 - GitHub Release title: `Korean Patch - 2026-11-27`.
@@ -89,9 +110,9 @@ The official ZIP omits the characterset and common font list and contains:
 - `RunKoreanPatch.bat`, `KoreanPatch.ps1`, bilingual `README.txt`, and
   `SHA256SUMS.txt`.
 
-The latest released ZIP is
+The 2026-11-27 released ZIP was
 `dist/20261127234257/KingdomsOfAmalur_Korean_zh_cn_20261127234257.zip`. Its
-SHA-256 is
+SHA-256 was
 `7e701a54a94663323e35a5cd0dfe408f67a71ed4c56f345cfb8c98fcd9e0eb84`.
 It contains 32 payload files (three localization binaries and 29 Noto font
 resources), with no common font list or characterset. Generated `dist/`
@@ -148,9 +169,10 @@ matched against a depot manifest; the in-game test was a brief smoke test.
   English resources. The release binaries are generated from `work/zh_cn/`;
   `src/` remains immutable.
 
-- The 2026-11-27 23:42 JST package supersedes the 2026-11-15 22:51 JST
-  snapshot. Subsequent accepted translation edits require a new build and
-  validation before another release; do not silently reuse this ZIP.
+- The 2026-12-01 08:59 JST package supersedes the 2026-11-27 23:42 JST
+  snapshot. The November 27 package superseded the November 15 snapshot.
+  Subsequent accepted translation edits require a new build and validation
+  before another release; do not silently reuse an older ZIP.
 
 ## Build Record and Optional Validation
 
