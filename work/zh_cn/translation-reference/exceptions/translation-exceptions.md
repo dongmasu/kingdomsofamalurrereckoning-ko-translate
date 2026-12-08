@@ -6,6 +6,38 @@ accepted sentence edit. Full evidence and routine edit history remain in
 `work/zh_cn/audit/`. Entries below state whether a decision is confirmed,
 working, or unresolved; do not promote a scoped example into a global rule.
 
+## Key-Scoped Affix Wording
+
+For `affix:69` variants `11`, `12`, `14`, `21`, `22`, and `24`, use
+`부서짐` for English `broken`. The user identified this modifier as appearing
+after the item name and approved the state-noun wording. This decision does
+not establish a general rule for other affixes or variant codes. See the
+[edit record](../../audit/affix-69-broken-wording-20261208.md).
+
+## Aster Spelling
+
+For the exact English name `Aster`, use `애스터` consistently in the
+reviewed `base` and `default` rows, including family and inheritance
+references. This is a spelling decision, not an assertion that all Aster
+compounds share one referent or owner. Do not conflate English `Astor` or
+`Asterin` with `Aster`. Existing English-parenthetical coverage is unchanged.
+See the [cross-language review](../../audit/aster-spelling-review-D22002.md).
+
+## Askel Thorin
+
+For the 17 reviewed English occurrences at `default:2031`, `5142`, `9429`,
+`9831`, `10304`, `11156`, `12269`, `17870`, `20545`, `27513`, `35202`,
+`41420`, `43285`, `49840`, `50811`, `55134`, and `62635`, use
+`애스켈 소린(Askel Thorin)` when the source gives the full name and
+`애스켈(Askel)` for the short name, including possessive forms. Pair each
+occurrence with its English name. This follows the user's in-game listening
+that the pronunciation is closer to `애스켈`; Japanese `アスケル` supports
+the name reading. Chinese corroborates identity but varies its transliteration
+by row (`阿斯克尔`, `艾斯克尔`, `阿斯克`); do not use those variants to
+override the approved Korean form. This supersedes the Korean pronunciation
+in D-20834 only; retain `소린`. See the
+[pronunciation review](../../audit/proper-name-review-D22001.md).
+
 ## Refugee Terminology
 
 For people explicitly called `refugee(s)` in the English source, use `난민`
