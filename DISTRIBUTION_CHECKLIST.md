@@ -24,7 +24,28 @@ assets, and release notes.
   wording. Review every match and confirm the public note contains no
   unperformed-test disclaimer.
 
-## Latest Release: 2026-12-09
+## Latest Release: 2026-12-26
+
+- Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261226221656`.
+- GitHub Release title: `Korean Patch - 2026-12-26`.
+- ZIP: `dist/20261226221656/KingdomsOfAmalur_Korean_zh_cn_20261226221656.zip`.
+- ZIP size: 5,548,274 bytes.
+- ZIP SHA-256: `41a0298a49c313064293b94b9f9bcbfaa1af1f95483c8353965bbfd47c3cc954`.
+- This package supersedes the 2026-12-09 release tagged
+  `KingdomsOfAmalur_Korean_zh_cn_20261209065907`. The ZIP is a GitHub
+  Release asset, not a Git-tracked file.
+- Re-reviewed all 73,430 active Korean rows in `default`, `base`, and
+  `affix`; applied evidence-supported corrections to dialogue, proper names,
+  English annotations, and variant labels.
+- `bash tools/build.sh` passed 13 installer tests, structural checks for
+  `affix` (3,451 rows), `base` (4,844 rows), and `default` (65,135 rows),
+  immutable-sidecar checks, binary round trips, and ZIP integrity validation.
+- All 157 tool tests and 52 audit tests passed. All 65,135 dialogue-review
+  fingerprints validated; dialogue catalogs and the repeated-source index
+  passed reproducibility checks. The supported source-game baseline remains
+  `cs:15032`.
+
+## Previous Release: 2026-12-09
 
 - Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261209065907`.
 - GitHub Release title: `Korean Patch - 2026-12-09`.

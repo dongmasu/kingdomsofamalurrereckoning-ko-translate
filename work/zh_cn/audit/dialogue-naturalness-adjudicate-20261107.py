@@ -22,10 +22,10 @@ sys.modules[AUDIT_SPEC.name] = AUDIT
 AUDIT_SPEC.loader.exec_module(AUDIT)
 
 OUT = AUDIT.OUT / "adjudication"
-MODEL = "reasoning"
+MODEL = "pro"
 VERIFY_DIR = OUT / "verification"
 VERIFY_MODEL = "standard"
-VERSION = "dialogue-naturalness-adjudication-v1"
+VERSION = "dialogue-naturalness-adjudication-v2"
 LOCK = threading.Lock()
 PLACEHOLDER_RE = re.compile(r"\{[^{}]+\}")
 

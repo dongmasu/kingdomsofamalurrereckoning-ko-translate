@@ -26,14 +26,18 @@ PATHS = {
         for key, locale in (("en", "en_us"), ("ja", "ja_jp"), ("zh", "zh_cn"))
     },
 }
-VERSION = "dialogue-naturalness-v1"
+VERSION = "dialogue-naturalness-v2"
 EXPECTED_ROWS = 65135
 LOCK = threading.Lock()
 REVIEWERS = ("native_naturalness", "independent_naturalness")
 MODEL_BY_REVIEWER = {
     "native_naturalness": "standard",
-    "independent_naturalness": "reasoning",
+    "independent_naturalness": "pro",
 }
+
+class AuditConfigurationError(RuntimeError):
+    pass
+
 
 PROMPTS = {
     "native_naturalness": """You are a meticulous Korean game-dialogue editor.
@@ -245,12 +249,16 @@ def call_model(system, content, model):
     base_url = os.environ.get("LITELLM_BASE_URL", "http://localhost:4000/v1").rstrip("/")
     if not re.match(r"^http://(?:localhost|127\.0\.0\.1):\d+(?:/v1)?$", base_url):
         raise ValueError("Only the configured local LiteLLM endpoint is allowed")
-    if model not in {"standard", "reasoning"}:
+    if model not in {"standard", "pro"}:
         raise ValueError("Use an approved LiteLLM semantic alias")
     headers = {"Content-Type": "application/json"}
     api_key = os.environ.get("LITELLM_API_KEY")
-    if api_key:
-        headers["Authorization"] = f"Bearer {api_key}"
+    if not api_key:
+        raise AuditConfigurationError(
+            "LITELLM_API_KEY is required; load it for this command from "
+            "$HOME/ai/scripts/litellm-master-key.mjs"
+        )
+    headers["Authorization"] = f"Bearer {api_key}"
     payload = {
         "model": model,
         "messages": [
@@ -258,7 +266,7 @@ def call_model(system, content, model):
             {"role": "user", "content": content},
         ],
         "max_completion_tokens": 18000,
-        "reasoning_effort": "low",
+        "reasoning_effort": "medium" if model == "pro" else "low",
         "response_format": {"type": "json_object"},
     }
     request = urllib.request.Request(
@@ -323,6 +331,8 @@ def run_batch(reviewer, index, batch, snapshot_hash):
             if attempt == 4:
                 raise
             time.sleep(min(60, 4 * (attempt + 1)))
+        except AuditConfigurationError:
+            raise
         except Exception as error:
             with LOCK:
                 print(

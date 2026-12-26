@@ -20,7 +20,17 @@ game-context distinction from `Lockpicking`; Chinese `制锁` conflicts and is
 recorded. See the
 [`locksmith term review`](locksmith-term-review-20261116.md).
 
-## Latest Release Snapshot (2026-12-09)
+## Latest Release Snapshot (2026-12-26)
+
+`release-20261226.md` records the verified package, checksum, selected
+changes, and validation for tag
+`KingdomsOfAmalur_Korean_zh_cn_20261226221656`. Its
+[`public release notes`](release-20261226-public-notes.md) are the GitHub
+release body. The previous snapshot remains in
+[`release-20261209.md`](release-20261209.md), with its
+[`public release notes`](release-20261209-public-notes.md).
+
+## Previous Release Snapshot (2026-12-09)
 
 `release-20261209.md` records the verified package, checksum, selected
 changes, and validation for tag

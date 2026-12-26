@@ -1,4 +1,7 @@
 import importlib.util
+import io
+import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
@@ -9,6 +12,43 @@ SCRIPT = Path(__file__).with_name("dialogue-naturalness-audit-20261106.py")
 SPEC = importlib.util.spec_from_file_location("dialogue_naturalness_audit", SCRIPT)
 AUDIT = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(AUDIT)
+
+
+class ModelRequestTests(unittest.TestCase):
+    def test_missing_api_key_fails_before_network(self):
+        with mock.patch.dict(os.environ, {}, clear=True):
+            with mock.patch.object(AUDIT.urllib.request, "urlopen") as urlopen:
+                with self.assertRaisesRegex(
+                    AUDIT.AuditConfigurationError, "LITELLM_API_KEY"
+                ):
+                    AUDIT.call_model("system", "synthetic", "pro")
+                urlopen.assert_not_called()
+
+    def test_pro_request_uses_authentication_and_medium_effort(self):
+        completion = {
+            "choices": [{
+                "finish_reason": "stop",
+                "message": {"content": "{\"ok\":true}"},
+            }],
+            "usage": {"total_tokens": 1},
+        }
+        response = io.BytesIO(json.dumps(completion).encode("utf-8"))
+        with mock.patch.dict(
+            os.environ, {"LITELLM_API_KEY": "test-key"}, clear=True
+        ):
+            with mock.patch.object(
+                AUDIT.urllib.request, "urlopen", return_value=response
+            ) as urlopen:
+                result, usage = AUDIT.call_model("system", "synthetic", "pro")
+
+        request = urlopen.call_args.args[0]
+        payload = json.loads(request.data)
+        self.assertEqual(request.full_url, "http://localhost:4000/v1/chat/completions")
+        self.assertEqual(request.get_header("Authorization"), "Bearer test-key")
+        self.assertEqual(payload["model"], "pro")
+        self.assertEqual(payload["reasoning_effort"], "medium")
+        self.assertEqual(result, {"ok": True})
+        self.assertEqual(usage, {"total_tokens": 1})
 
 
 class ReviewValidationTests(unittest.TestCase):
