@@ -5,6 +5,11 @@ resources, validate and package the Korean patch, and run its installer.
 Unless a command says otherwise, run it from the repository root with Python 3
 or the shell named in the command.
 
+## Optional Korean font conversion
+
+See [TTF conversion](../work/zh_cn/translation-reference/font-resources.md#ttf-변환기)
+for setup, CLI examples and validation. The converter never replaces `src/font`.
+
 ## Optional Lua Script Extraction
 
 Lua extraction is not required for translation. It was investigated as

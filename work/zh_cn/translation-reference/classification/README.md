@@ -1,5 +1,10 @@
 # Classification
 
+`dialogue-voice-index.tsv` records individual quest response occurrences.
+Generate with `python3 work/zh_cn/audit/build_dialogue_voice_index.py` or
+verify with `--check`. See [speaker evidence](../../audit/speaker-mapping-20261228.md)
+for confidence filters. A condition reference is not a verified playback speaker.
+
 `default-quest-asset-index.tsv` maps default localization IDs to candidate
 quest assets. `dialogue-context-id-catalog.tsv` and
 `dialogue-context-asset-catalog.tsv` summarize ID- and asset-level grouping.

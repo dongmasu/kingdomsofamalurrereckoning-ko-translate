@@ -24,7 +24,19 @@ assets, and release notes.
   wording. Review every match and confirm the public note contains no
   unperformed-test disclaimer.
 
-## Latest Release: 2026-12-26
+## Latest Release: 2026-12-28
+
+- Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261228152226`.
+- GitHub Release title: `Korean Patch - 2026-12-28`.
+- ZIP: `dist/20261228152226/KingdomsOfAmalur_Korean_zh_cn_20261228152226.zip`.
+- ZIP size: 5,547,294 bytes.
+- ZIP SHA-256: `451f9d7f9fd7db0be5f5cace242476dae0517ea6f6df07a7a165778871eec826`.
+- Revised 1,439 default strings since December 26, including 1,421 grouped
+  register edits. The installer and packaged Noto font resources are unchanged.
+- Passed 161 tool tests, 55 audit tests, CSV structure and sidecar checks,
+  all three binary round trips and ZIP validation. No new in-game test.
+
+## Previous Release: 2026-12-26
 
 - Official tag: `KingdomsOfAmalur_Korean_zh_cn_20261226221656`.
 - GitHub Release title: `Korean Patch - 2026-12-26`.

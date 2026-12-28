@@ -1,5 +1,7 @@
 # Translation References
 
+[한글 폰트 구조와 지원 범위](font-resources.md) · [TTF 변환 설계와 검증 기준](font-resources.md#ttf-변환-설계)
+
 Canonical, reusable reference data for the active Korean localization lives
 here, separate from chronological audit evidence. Follow the game-agnostic
 workflow in the repository's `TRANSLATION-ROLE.md`; adapt these datasets to
